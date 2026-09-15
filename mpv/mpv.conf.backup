@@ -8,6 +8,8 @@ hwdec-codecs=all
 
 # Default Audio Language
 alang=en
+volume=50
+volume-max=100
 
 # For Playing Youtube Videos with yt-dlp
 script-opts=ytdl_hook-ytdl_path=__YT_DLP_PATH__
