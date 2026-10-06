@@ -38,7 +38,7 @@
 
 _BINARIES=(
     "yt-dlp        https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp"
-    "ytdownloader-linux  https://github.com/AswinGopal/ytdlp-gui/releases/latest/download/ytdownloader-linux"
+    "ytdownloader-linux  https://github.com/AswinGopal/ytdlp-gui-pro/releases/latest/download/ytdownloader-linux"
 )
 
 # ------------------------------------------------------------------------------
